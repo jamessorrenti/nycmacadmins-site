@@ -118,5 +118,34 @@
     "sponsor_link": "https://fleetdm.com/",
     "signup_link": "https://forms.gle/M9ErG92rfvpe1ebNA",
     "contact_email": "info@nycmacadmins.com"
+  },
+  {
+    "name": "February 2027 Meetup",
+    "full_name": "NYC Mac Admins February 2027 Meetup",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-02",
+    "location": "New York, NY",
+    "organizer": "NYC Mac Admins",
+    "website": "https://nycmacadmins.com/events/2027-02-02-february-meetup/",
+    "type": "meetup",
+    "videos": "",
+    "language": "en",
+    "slug": "2027-02-02-february-meetup",
+    "status": "published",
+    "start": "2027-02-02T16:30:00-05:00",
+    "doors": "2027-02-02T16:00:00-05:00",
+    "location_name": "Midtown",
+    "address": "Address provided upon registration",
+    "general_info": "Entry begins at 4:00pm with presentations and discussions beginning at 4:30pm.",
+    "presentation_title": "Exploring Apple's Exclave Architecture: Kernel, M4, and A18",
+    "presentation_info": "Olivia Gallucci is a Senior Security Engineer at Netflix focused on macOS internals, and detection engineering. She previously worked in offensive security at Apple, SECUINFRA GmbH, the U.S. Government, and Deloitte. Olivia is also the founder of two ventures: Offensive Services, a security consultancy, and OG Health & Fitness. She graduated top of her class and is passionate about low-level systems, free and open-source software, and security research. Outside of cybersecurity, she enjoys competitive sailing, cooking, and reading about the history of computing.",
+    "speakers": [
+      "Olivia Gallucci"
+    ],
+    "sponsor": "Furb",
+    "sponsor_info": "Thanks to this month's sponsor, Furb, for providing food and refreshments.",
+    "sponsor_link": "https://furb.fr",
+    "signup_link": "https://forms.gle/Ljs5PMJEDWGMDB8V7",
+    "contact_email": "info@nycmacadmins.com"
   }
 ]
